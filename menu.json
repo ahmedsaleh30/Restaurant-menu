@@ -1,0 +1,916 @@
+{
+  "restaurantName": "حضرموت",
+  "tagline": "أصل المندي والمشويات – دمياط",
+  "logoEmoji": "🔥",
+  "currency": "جنيه",
+  "footer": "فرع دمياط – الكورنيش – بجوار مسجد الصحابة | للحجز والاستفسار: 01027578718 – 01132633787 – 01210910888",
+  "categories": [
+    {
+      "name": "قسم الوجبات",
+      "items": [
+        {
+          "name": "وجبة ميكس",
+          "description": "ربع فراخ + تمن كفتة + الأرز مشوي أو مندي",
+          "price": 200,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة جامبو",
+          "description": "ربع فراخ + ربع كفتة + الأرز مشوي أو مندي",
+          "price": 260,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة الأكابر",
+          "description": "ربع فراخ + تمن كفتة + تمن طرب + الأرز مشوي أو مندي",
+          "price": 290,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة الكبير",
+          "description": "ربع فراخ + تمن كفتة + تمن كباب + الأرز مشوي أو مندي",
+          "price": 310,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة الشيف",
+          "description": "ربع فراخ + 2 كفتة + الأرز مشوي أو مندي",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة الشيش",
+          "description": "ربع فراخ + 1 كفتة + الأرز مشوي أو مندي",
+          "price": 150,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة الكيف",
+          "description": "ربع فراخ + تمن سجق + الأرز مشوي أو مندي",
+          "price": 190,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة المعلم",
+          "description": "ربع فراخ + تمن طرب + الأرز مشوي أو مندي",
+          "price": 210,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة حضرموت 1",
+          "description": "نصف فراخ + الأرز مشوي أو مندي",
+          "price": 190,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة حضرموت 2",
+          "description": "ربع فراخ + الأرز مشوي أو مندي",
+          "price": 110,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة سوبر",
+          "description": "تمن شيش + تمن طرب + تمن كباب + الأرز",
+          "price": 325,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة التويستر",
+          "description": "تمن ستيك + تمن كفتة + تمن سجق + الأرز",
+          "price": 300,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة كفتة 6 قطع مع الأرز",
+          "description": "",
+          "price": 190,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "وجبة كفتة 4 قطع مع الأرز",
+          "description": "",
+          "price": 150,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ديك رومي + الأرز",
+          "description": "",
+          "price": 350,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم اللحوم المدفونة",
+      "items": [
+        {
+          "name": "نفر لحم مندي مع الأرز",
+          "description": "",
+          "price": 450,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نفر لحم كبسة مع الأرز",
+          "description": "",
+          "price": 460,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نفر لحم مضغوط مع الأرز",
+          "description": "",
+          "price": 460,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نفر لحم برياني مع الأرز",
+          "description": "",
+          "price": 460,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نفر لحم سوبر مع الأرز",
+          "description": "",
+          "price": 550,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم السندوتشات",
+      "items": [
+        {
+          "name": "سندوتش كباب",
+          "description": "",
+          "price": 125,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سندوتش شيش",
+          "description": "",
+          "price": 70,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سندوتش ستيك",
+          "description": "",
+          "price": 110,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سندوتش طرب",
+          "description": "",
+          "price": 95,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سندوتش كفتة",
+          "description": "السعر حسب الاختيار: 60 أو 80",
+          "price": 80,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "حواوشي",
+          "description": "السعر حسب الاختيار: 50 أو 70",
+          "price": 70,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سندوتش سجق",
+          "description": "",
+          "price": 80,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بوكس حضرموت 1",
+          "description": "1 كفتة + 1 حواوشي + 1 شيش",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بوكس حضرموت 2",
+          "description": "1 كفتة + 1 حواوشي + 1 شيش + 1 سجق",
+          "price": 260,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم التسويات",
+      "items": [
+        {
+          "name": "تسوية خروف مع الأرز",
+          "description": "حسب الوزن",
+          "price": "حسب الوزن",
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "تسوية تيس مع الأرز",
+          "description": "حسب الوزن",
+          "price": "حسب الوزن",
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "تسوية ديك رومي مع الأرز",
+          "description": "حسب الوزن",
+          "price": "حسب الوزن",
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "تسوية لحم",
+          "description": "حسب الوزن أو الفراخ",
+          "price": 60,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "الإضافات",
+      "items": [
+        {
+          "name": "سلطة خضراء",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صوص حار",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طحينة",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بابا غنوج",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "مخلل",
+          "description": "",
+          "price": 15,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ثومية",
+          "description": "",
+          "price": 30,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سلطة كولسلو",
+          "description": "",
+          "price": 30,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سلطة متوش",
+          "description": "",
+          "price": 35,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "خيار باللبن",
+          "description": "",
+          "price": 30,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بتنجان",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بطاطس متبلة",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "باكيت بوم فريت",
+          "description": "",
+          "price": 35,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "المشروبات",
+      "items": [
+        {
+          "name": "مياه كبيرة",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "مياه صغيرة",
+          "description": "",
+          "price": 10,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "مياه غازية",
+          "description": "",
+          "price": 25,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "قهوة",
+          "description": "",
+          "price": 30,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "شاي",
+          "description": "",
+          "price": 20,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم المشويات",
+      "items": [
+        {
+          "name": "كيلو ريش ضاني",
+          "description": "",
+          "price": 1200,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو كباب ضاني",
+          "description": "",
+          "price": 1100,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو كباب فلتو",
+          "description": "",
+          "price": 1000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو كباب مشكل",
+          "description": "",
+          "price": 800,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو كفتة",
+          "description": "",
+          "price": 600,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو كفتة ضاني",
+          "description": "",
+          "price": 750,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو طرب ضاني",
+          "description": "",
+          "price": 800,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو استيك",
+          "description": "",
+          "price": 900,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "موزة ضاني + الأرز",
+          "description": "",
+          "price": 500,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو ميكس",
+          "description": "",
+          "price": 650,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "فرخة شيش",
+          "description": "",
+          "price": 300,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "فرخة تكة",
+          "description": "",
+          "price": 310,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو سجق",
+          "description": "",
+          "price": 600,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو شيش طاووق",
+          "description": "",
+          "price": 550,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "كيلو بانيه مشوي",
+          "description": "",
+          "price": 500,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "جوز حمام محشي",
+          "description": "",
+          "price": 400,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم الدجاج التركي",
+      "items": [
+        {
+          "name": "فرخة مندي مع الأرز",
+          "description": "",
+          "price": 360,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نصف فرخة مندي مع الأرز",
+          "description": "",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ربع فرخة مندي مع الأرز",
+          "description": "",
+          "price": 100,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "فرخة كبسة مع الأرز",
+          "description": "",
+          "price": 370,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نصف فرخة كبسة مع الأرز",
+          "description": "",
+          "price": 185,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ربع فرخة كبسة مع الأرز",
+          "description": "",
+          "price": 105,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "فرخة برياني مع الأرز",
+          "description": "",
+          "price": 370,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نصف فرخة برياني مع الأرز",
+          "description": "",
+          "price": 185,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ربع فرخة برياني مع الأرز",
+          "description": "",
+          "price": 105,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بطة مندي مع الأرز",
+          "description": "",
+          "price": 900,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم الطواجن",
+      "items": [
+        {
+          "name": "طاجن كوارع",
+          "description": "",
+          "price": 260,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن عكاوي بالبصل",
+          "description": "",
+          "price": 260,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن لحمة بالبصل",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن ورق عنب بالكوارع",
+          "description": "",
+          "price": 270,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن خضار باللحم",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن بامية باللحم",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طاجن سجق",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم الطباخ",
+      "items": [
+        {
+          "name": "كيلو ممبار",
+          "description": "",
+          "price": 400,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طبق محشي ورق عنب",
+          "description": "",
+          "price": 60,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "طبق محشي مشكل",
+          "description": "",
+          "price": 70,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "مكرونة بشاميل",
+          "description": "",
+          "price": 50,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "خضار مشكل سادة",
+          "description": "",
+          "price": 40,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "بامية سادة",
+          "description": "",
+          "price": 40,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ملوخية سادة",
+          "description": "",
+          "price": 50,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "شوربة لسان عصفور",
+          "description": "",
+          "price": 25,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سمبوسة 5 قطع لحمة",
+          "description": "",
+          "price": 70,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سمبوسة 5 قطع جبنة",
+          "description": "",
+          "price": 50,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ورقة لحمة + أرز مصري",
+          "description": "",
+          "price": 270,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ورقة سجق + أرز مصري",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ورقة كبدة + أرز مصري",
+          "description": "",
+          "price": 260,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سيفرمياس أرز 10 أفراد",
+          "description": "",
+          "price": 500,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "سيفرمياس أرز 5 أفراد",
+          "description": "",
+          "price": 250,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "أرز بسمتي كبير",
+          "description": "",
+          "price": 60,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "أرز بسمتي صغير",
+          "description": "",
+          "price": 40,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "أرز مصري",
+          "description": "",
+          "price": 35,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم الصواني",
+      "items": [
+        {
+          "name": "صينية العيلة",
+          "description": "فرخة مشوي أو مندي + ربع كفتة + ربع طرب + 2 أرز",
+          "price": 695,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية العزومة",
+          "description": "فرخة مشوي أو مندي + ربع طرب + ربع كفتة + نفر لحم مندي + 2 خضار + 3 أرز",
+          "price": 1350,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية الصحاب",
+          "description": "تشكيلة مشويات ولحوم وأرز وشوربة؛ راجع الوصف في PDF",
+          "price": 2850,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية حضرموت المشكلة",
+          "description": "فرخة مندي + فرخة مشوي + ستيك + كفتة + ممبار + حمام + أرز",
+          "price": 2950,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية الأكيل",
+          "description": "2 فرد حمام + ربع كفتة + نصف فرخة مشوي أو مندي + 2 أرز",
+          "price": 790,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية السعادة",
+          "description": "تشكيلة مشويات وممبار وتيس وحمام وخضار وأرز",
+          "price": 3950,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية المندي المشكلة",
+          "description": "2 لحم مندي + 2 فرخة مندي + خضار + شوربة + أرز",
+          "price": 2100,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية اللحوم",
+          "description": "تيس مندي + ستيك مشوي + نصف طرب + أرز",
+          "price": 2450,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية التوفير",
+          "description": "نصف فرخة مشوي أو مندي + نفر لحم مندي + ربع كفتة + ملوخية + 2 أرز",
+          "price": 850,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية الانتيم",
+          "description": "2 فرد حمام + ربع طرب + نصف ستيك + 2 شوربة + 2 أرز",
+          "price": 950,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "صينية العريس",
+          "description": "بطاية مندي + ربع طرب + 2 فرد حمام + ربع سجق",
+          "price": 1700,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "قسم العزائم والولائم",
+      "items": [
+        {
+          "name": "خروف مندي (18:20) + الأرز",
+          "description": "",
+          "price": 14000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نصف خروف مندي مع الأرز",
+          "description": "",
+          "price": 7000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ربع خروف مندي مع الأرز",
+          "description": "",
+          "price": 3500,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ثمن خروف مندي مع الأرز",
+          "description": "",
+          "price": 1750,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "تيس مندي (8:10) + الأرز",
+          "description": "",
+          "price": 8000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "نصف تيس مندي مع الأرز",
+          "description": "",
+          "price": 4000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ربع تيس مندي مع الأرز",
+          "description": "",
+          "price": 2000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ثمن تيس مندي مع الأرز",
+          "description": "",
+          "price": 1000,
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "ديك رومي (8:10) + الأرز",
+          "description": "",
+          "price": 3000,
+          "image": "",
+          "available": true
+        }
+      ]
+    }
+  ]
+}

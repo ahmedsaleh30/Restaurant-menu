@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b28">
+  <title>منيو مطعمنا</title>
+  <style>
+    :root{--bg:#f5f3ee;--ink:#172b28;--muted:#737b75;--brand:#176b5b;--gold:#d9a441;--card:#fff;--line:#e8e4da}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+    .hero{background:linear-gradient(135deg,#122a27,#1c5146);color:#fff;padding:30px 18px 25px;text-align:center;border-radius:0 0 28px 28px}
+    .logo{width:76px;height:76px;border:2px solid #e3bd70;border-radius:50%;display:grid;place-items:center;margin:0 auto 12px;font-size:32px;background:#ffffff12}
+    .hero h1{font-size:27px;margin:0 0 6px}.hero p{margin:0;color:#d7e4dd;font-size:14px}
+    .wrap{max-width:900px;margin:auto;padding:18px 14px 45px}
+    .search{margin:-3px auto 17px;position:relative}.search input{width:100%;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:#fff;font:inherit;outline:none;box-shadow:0 6px 18px #172b280b}
+    .cats{display:flex;gap:9px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:thin}
+    .cat{white-space:nowrap;border:1px solid #d8d4c9;background:#fff;color:var(--ink);border-radius:30px;padding:9px 16px;font:inherit;cursor:pointer}
+    .cat.active{background:var(--brand);border-color:var(--brand);color:#fff}
+    .section-title{display:flex;align-items:center;gap:10px;margin:14px 2px}.section-title h2{font-size:20px;margin:0}.section-title span{height:1px;background:var(--line);flex:1}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .item{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #172b2808}
+    .photo{height:145px;background:linear-gradient(135deg,#e9e5d9,#d7e2d8);display:grid;place-items:center;color:#61766b;font-size:42px;overflow:hidden}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .info{padding:12px}.name{font-size:16px;font-weight:750;margin:0 0 5px}.desc{font-size:12px;color:var(--muted);line-height:1.6;min-height:20px;margin:0 0 10px}
+    .bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-weight:800;color:var(--brand);font-size:16px}.unavailable{font-size:11px;color:#a33;background:#fff0ee;padding:5px 8px;border-radius:20px}
+    .empty{padding:30px;text-align:center;color:var(--muted);background:#fff;border-radius:16px;border:1px dashed var(--line)}
+    footer{text-align:center;color:var(--muted);font-size:12px;padding:22px 5px}
+    @media(min-width:700px){.hero{padding:42px}.hero h1{font-size:34px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo{height:175px}}
+    @media(max-width:390px){.grid{grid-template-columns:1fr}.photo{height:175px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="logo" id="logo">🍽️</div>
+    <h1 id="restaurantName">منيو مطعمنا</h1>
+    <p id="tagline">طعم تحبه… وجودة تثق فيها</p>
+  </header>
+  <main class="wrap">
+    <div class="search"><input id="search" type="search" placeholder="ابحث عن وجبتك المفضلة..." aria-label="ابحث في المنيو"></div>
+    <nav class="cats" id="categories" aria-label="أقسام المنيو"></nav>
+    <div id="menu"></div>
+    <footer id="footer">نسعد بزيارتكم ❤️</footer>
+  </main>
+<script>
+let data = null, activeCategory = "الكل";
+const $ = s => document.querySelector(s);
+function safe(v){return String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function render(){
+  const q = $("#search").value.trim().toLowerCase();
+  const cats = ["الكل", ...(data.categories||[]).map(c=>c.name)];
+  $("#categories").innerHTML = cats.map(c=>`<button class="cat ${c===activeCategory?'active':''}" data-cat="${safe(c)}">${safe(c)}</button>`).join("");
+  $("#categories").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;render();}));
+  let out = "";
+  (data.categories||[]).forEach(cat=>{
+    if(activeCategory!=="الكل" && activeCategory!==cat.name) return;
+    const items=(cat.items||[]).filter(it=>{
+      const hay=(it.name+" "+(it.description||"")).toLowerCase();
+      return hay.includes(q);
+    });
+    if(!items.length) return;
+    out += `<section><div class="section-title"><h2>${safe(cat.name)}</h2><span></span></div><div class="grid">`;
+    items.forEach(it=>{
+      const photo=it.image ? `<img src="${safe(it.image)}" alt="${safe(it.name)}" loading="lazy" onerror="this.parentElement.textContent='🍽️'">` : "🍽️";
+      out += `<article class="item"><div class="photo">${photo}</div><div class="info"><h3 class="name">${safe(it.name)}</h3><p class="desc">${safe(it.description||"")}</p><div class="bottom"><span class="price">${safe(it.price)} ${safe(data.currency||"جنيه")}</span>${it.available===false?'<span class="unavailable">غير متاح حالياً</span>':''}</div></div></article>`;
+    });
+    out += `</div></section>`;
+  });
+  $("#menu").innerHTML=out || `<div class="empty">لا توجد أصناف مطابقة لبحثك.</div>`;
+}
+async function start(){
+  try{
+    const r=await fetch("./menu.json",{cache:"no-store"});
+    if(!r.ok) throw new Error("menu.json");
+    data=await r.json();
+    $("#restaurantName").textContent=data.restaurantName||"منيو مطعمنا";
+    $("#tagline").textContent=data.tagline||"";
+    $("#logo").textContent=data.logoEmoji||"🍽️";
+    $("#footer").textContent=data.footer||"نسعد بزيارتكم ❤️";
+    render();
+    $("#search").addEventListener("input",render);
+  }catch(e){$("#menu").innerHTML='<div class="empty">تعذّر تحميل المنيو. تأكد من رفع ملف menu.json بجانب index.html.</div>';}
+}
+start();
+</script>
+</body>
+</html>
